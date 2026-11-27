@@ -14,9 +14,3 @@ addons:
         slug: "spoolman"
         description: "Manage your 3D printer filament with Spoolman on Home Assistant and keep track of your spools effortlessly."
         url: "https://github.com/jpwaters09/Home-Assistant-Addons/tree/main/Spoolman"
-
-    Part_DB:
-        name: "Part-DB"
-        slug: "partdb"
-        description: "Manage electronic components and inventory"
-        url: "https://github.com/jpwaters09/Home-Assistant-Addons/tree/main/Part-DB"
