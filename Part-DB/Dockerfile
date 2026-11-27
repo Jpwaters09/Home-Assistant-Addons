@@ -11,6 +11,15 @@ RUN mkdir -p /opt/partdb \
 
 WORKDIR /opt/partdb
 
+RUN printf '%s\n' \
+    '<Directory /opt/partdb/public>' \
+    '    Options -Indexes +FollowSymLinks' \
+    '    AllowOverride All' \
+    '    Require all granted' \
+    '</Directory>' \
+    > /etc/apache2/conf-available/ha-partdb.conf \
+    && a2enconf ha-partdb
+
 COPY run.sh /usr/local/bin/ha-partdb-run.sh
 RUN sed -i 's/\r$//' /usr/local/bin/ha-partdb-run.sh \
     && chmod 0755 /usr/local/bin/ha-partdb-run.sh
