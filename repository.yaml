@@ -3,14 +3,20 @@ url: "https://github.com/jpwaters09/Home-Assistant-Addons"
 maintainer: "Jacob Waters <jacob@jpwaters09.com>"
 
 addons:
-  MYST_Nodes:
-    name: "MYST Nodes"
-    slug: "myst_nodes"
-    description: "Run your own Mysterium Network node on Home Assistant and earn MYST tokens."
-    url: "https://github.com/jpwaters09/Home-Assistant-Addons/tree/main/MYST%20Nodes"
+	MYST_Nodes:
+		name: "MYST Nodes"
+		slug: "myst_nodes"
+		description: "Run your own Mysterium Network node on Home Assistant and earn MYST tokens."
+		url: "https://github.com/jpwaters09/Home-Assistant-Addons/tree/main/MYST%20Nodes"
 
-  Spoolman:
-    name: "Spoolman"
-    slug: "spoolman"
-    description: "Manage your 3D printer filament with Spoolman on Home Assistant and keep track of your spools effortlessly."
-    url: "https://github.com/jpwaters09/Home-Assistant-Addons/tree/main/Spoolman"
+	Spoolman:
+		name: "Spoolman"
+		slug: "spoolman"
+		description: "Manage your 3D printer filament with Spoolman on Home Assistant and keep track of your spools effortlessly."
+		url: "https://github.com/jpwaters09/Home-Assistant-Addons/tree/main/Spoolman"
+
+	Part-DB:
+		name: "Part-DB"
+		slug: "partdb"
+		description: "Manage electronic components and inventory."
+		url: "https://github.com/jpwaters09/Home-Assistant-Addons/tree/main/Part-DB"
