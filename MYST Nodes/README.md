@@ -1,58 +1,57 @@
 # Mysterium Nodes
 
-#### **Disclaimer:** This add-on is **not affiliated with, endorsed, or maintained** by Mysterium Nodes or the Mysterium Network
-#### By installing this add-on, you agree to the Mysterium Nodes [Terms and Conditions](https://www.mystnodes.com/legal/terms-and-conditions)
+> **Note:** This is an unofficial Home Assistant add-on for [Mysterium Node](https://www.mystnodes.com/). It is not affiliated with, endorsed by, or maintained by Mysterium or the Mysterium Network.
 
-Developed by **Jacob Waters**. \
-If you encounter any issues, feel free to contact me at [jacob@jpwaters09.com](mailto:jacob@jpwaters09.com)
+By installing and using this add-on, you agree to the [Mysterium Node Terms and Conditions](https://www.mystnodes.com/legal/terms-and-conditions).
 
+Developed by **Jacob Waters**.
+If you encounter an issue with this add-on, contact [jacob@jpwaters09.com](mailto:jacob@jpwaters09.com)
 
-<a href="https://github.com/jpwaters09"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=flat" height="40" alt="GitHub Logo"/></a>
-<a href="https://x.com/jpwaters09"><img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=000000&logoColor=white&labelColor=&style=flat" height="40" alt="X Logo"/></a>
-<a href="https://patreon.com/Jpwaters09"><img src="https://img.shields.io/static/v1?message=Patreon&logo=patreon&label=&color=F96854&logoColor=white&labelColor=&style=flat" height="40" alt="Patreon Logo"/></a>
+<p>
+  <a href="mailto:jacob@jpwaters09.com">Email</a> ·
+  <a href="https://github.com/Jpwaters09" target="_blank">GitHub</a> ·
+  <a href="https://x.com/Jpwaters09" target="_blank">X</a> ·
+  <a href="https://instagram.com/Jpwaters09" target="_blank">Instagram</a> ·
+  <a href="https://reddit.com/u/Jpwaters09" target="_blank">Reddit</a> ·
+  <a href="https://linkedin.com/in/Jpwaters09" target="_blank">LinkedIn</a> ·
+  <a href="https://patreon.com/Jpwaters09" target="_blank">Patreon</a> ·
+  <a href="https://jpwaters09.com" target="_blank">Website</a>
+</p>
 
 ---
 
-Run your own **unofficial Mysterium Network node** on Home Assistant and earn **MYST tokens**.
-
-&nbsp;
+Run an unofficial **Mysterium Network node** on Home Assistant.
 
 ## Usage
 1. Create an account at [https://www.mystnodes.com/](https://mystnodes.co/?referral_code=IW6Y6LzQnDtSrfZPhqDZYjfpOEGrsAuE0C2QNuRV)
-2. Create a crypto wallet with MetaMask, then copy your **polygon wallet address** (you will need this later)
-3. Once the add-on is installed, click on 'Open web UI', then follow the setup instructions to link your node.
-4. To view node statistics, earnings, and manage settings, visit the same address above at any time.
-
-&nbsp;
+2. Install this add-on.
+3. Open the add-on’s **Configuration** tab and accept the Mysterium Node Terms and Conditions.
+4. Start the add-on and select **Open Web UI**.
+5. Follow the Mysterium Node setup process to link and configure your node.
+6. Return to the Web UI to view node status, traffic, earnings, and settings.
 
 ## About
-### What is this add-on?
-This add-on allows you to run a Mysterium Node directly on Home Assistant. By participating in the network, your device can help provide secure, encrypted access to the internet while earning MYST tokens.
+
+### What is Mysterium Node?
+
+[Mysterium Node](https://www.mystnodes.com/) lets you operate a node on the Mysterium Network. A node can provide network capacity to the network and may earn MYST tokens, subject to Mysterium’s terms, availability, local laws, tax obligations, and network conditions.
 
 ### How is your connection used?
-When running this add-on, your device acts as a network node that contributes bandwidth to the Mysterium Network. The network uses your connection for verified purposes, such as providing privacy-focused routing and supporting market research or other legitimate services.
 
-&nbsp;
+A running node can route network traffic through your internet connection. Before enabling it, make sure you understand your internet provider’s terms, any data limits, and the network and privacy implications of operating an exit node.
 
-## Licence
-MIT License
+### Configuration
 
-Copyright (c) 2026 Jacob Waters
+This add-on requires accepting Mysterium’s Terms and Conditions in its configuration before it will start.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Support
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+For Mysterium Node account, node, earnings, or network support, use the [Mysterium help centre](https://help.mystnodes.com/) or official Mysterium support channels.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+For Home Assistant add-on packaging issues, use this repository’s issue tracker.
 
+## License
+
+This Home Assistant add-on wrapper is licensed under the MIT License.
+
+Mysterium Node is separate upstream software and remains subject to its own licence and terms.

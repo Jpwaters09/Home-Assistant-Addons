@@ -1,53 +1,49 @@
 # Spoolman
 
-#### **Note**: This add-on is an unofficial Home Assistant integration for Spoolman.
+> **Note:** This is an unofficial Home Assistant add-on for [Spoolman](https://github.com/Donkie/Spoolman). It is not affiliated with the Spoolman project.
 
-Developed by **Jacob Waters**. \
-If you encounter any issues, feel free to contact me at [jacob@jpwaters09.com](mailto:jacob@jpwaters09.com)
+Developed by **Jacob Waters**.
+If you encounter an issue with this add-on, contact [jacob@jpwaters09.com](mailto:jacob@jpwaters09.com)
 
-
-<a href="https://github.com/jpwaters09"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=flat" height="40" alt="GitHub Logo"/></a>
-<a href="https://x.com/jpwaters09"><img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=000000&logoColor=white&labelColor=&style=flat" height="40" alt="X Logo"/></a>
-<a href="https://patreon.com/Jpwaters09"><img src="https://img.shields.io/static/v1?message=Patreon&logo=patreon&label=&color=F96854&logoColor=white&labelColor=&style=flat" height="40" alt="Patreon Logo"/></a>
+<p>
+  <a href="mailto:jacob@jpwaters09.com">Email</a> ·
+  <a href="https://github.com/Jpwaters09" target="_blank">GitHub</a> ·
+  <a href="https://x.com/Jpwaters09" target="_blank">X</a> ·
+  <a href="https://instagram.com/Jpwaters09" target="_blank">Instagram</a> ·
+  <a href="https://reddit.com/u/Jpwaters09" target="_blank">Reddit</a> ·
+  <a href="https://linkedin.com/in/Jpwaters09" target="_blank">LinkedIn</a> ·
+  <a href="https://patreon.com/Jpwaters09" target="_blank">Patreon</a> ·
+  <a href="https://jpwaters09.com" target="_blank">Website</a>
+</p>
 
 ---
 
-Run your own **Spoolman instance** on Home Assistant to **manage and monitor your spools**.
-
-&nbsp;
+Run your own **Spoolman instance** on Home Assistant to manage your 3D-printer filament inventory.
 
 ## Usage
-1. Once the add-on is installed, click on **Open Web UI**.
-2. Add your filament spools and configure your inventory.
-3. To view filament statistics, inventory, and manage settings, revisit the Web UI at any time.
-
-&nbsp;
+1. Install the add-on and start it.
+2. Select **Open Web UI**.
+3. Add filament types, vendors, and spools to create your inventory.
+4. Connect compatible services, such as Klipper or Moonraker, if you want to track filament usage automatically.
 
 ## About
-### What is this add-on?
-This add-on allows you to run Spoolman directly on Home Assistant, enabling you to monitor your filament spools, track usage, and manage inventory efficiently.
 
-&nbsp;
+### What is Spoolman?
 
-## Licence
-MIT License
+[Spoolman](https://github.com/Donkie/Spoolman) is an open-source filament-spool management tool for 3D printing. It helps track filament types, colours, remaining weight, vendors, costs, and usage.
 
-Copyright (c) 2026 Jacob Waters
+### Data and backups
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This add-on stores its data in Home Assistant’s persistent shared storage. Include the add-on when creating Home Assistant backups to protect your spool inventory.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## Support
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+For Spoolman application documentation and upstream issues, visit the [Spoolman GitHub repository](https://github.com/Donkie/Spoolman).
+
+For Home Assistant add-on packaging issues, use this repository’s issue tracker.
+
+## License
+
+This Home Assistant add-on wrapper is licensed under the MIT License.
+
+Spoolman itself is licensed under the [MIT License](https://github.com/Donkie/Spoolman/blob/master/LICENSE).
