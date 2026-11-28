@@ -1,6 +1,6 @@
 name: Part-DB
 description: Manage electronic components and inventory
-version: "0.1.0"
+version: "2.21.2"
 webui: http://[HOST]:[PORT:8085]
 url: https://github.com/Jpwaters09/Home-Assistant-Addons/tree/main/Part-DB/
 maintainer: Jacob Waters
