@@ -1,4 +1,4 @@
-FROM jbtronics/part-db1:2.21.2
+FROM jbtronics/part-db1:2.22.0
 
 USER root
 
