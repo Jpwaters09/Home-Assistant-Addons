@@ -1,6 +1,6 @@
 name: Part-DB
 description: Manage electronic components, stock, and inventory with Part-DB on Home Assistant.
-version: "2.21.2"
+version: "2.22.0"
 webui: http://[HOST]:[PORT:8085]
 url: https://github.com/Jpwaters09/Home-Assistant-Addons/tree/main/Part-DB/
 maintainer: Jacob Waters
