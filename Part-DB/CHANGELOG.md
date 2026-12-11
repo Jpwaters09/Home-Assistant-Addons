@@ -1,6 +1,6 @@
 # What's Changed
 
-## v2.21.2
+## v2.22.0
 
 ### Added
-- Updated Part-DB to version 2.21.2
+- Updated Part-DB to version 2.22.0
