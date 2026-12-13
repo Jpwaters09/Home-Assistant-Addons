@@ -1,6 +1,6 @@
 # Mysterium Nodes
 
-> **Note:** This is an unofficial Home Assistant add-on for [Mysterium Node](https://www.mystnodes.com/). It is not affiliated with, endorsed by, or maintained by Mysterium or the Mysterium Network.
+> **Note:** This is an unofficial Home Assistant add-on for [Mysterium Node](https://mystnodes.com/). It is not affiliated with, endorsed by, or maintained by Mysterium or the Mysterium Network.
 
 By installing and using this add-on, you agree to the [Mysterium Node Terms and Conditions](https://mystnodes.com/legal/terms-and-conditions).
 
