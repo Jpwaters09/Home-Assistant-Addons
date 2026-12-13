@@ -2,7 +2,7 @@
 
 > **Note:** This is an unofficial Home Assistant add-on for [Mysterium Node](https://www.mystnodes.com/). It is not affiliated with, endorsed by, or maintained by Mysterium or the Mysterium Network.
 
-By installing and using this add-on, you agree to the [Mysterium Node Terms and Conditions](https://www.mystnodes.com/legal/terms-and-conditions).
+By installing and using this add-on, you agree to the [Mysterium Node Terms and Conditions](https://mystnodes.com/legal/terms-and-conditions).
 
 Developed by **Jacob Waters**.
 If you encounter an issue with this add-on, contact [jacob@jpwaters09.com](mailto:jacob@jpwaters09.com)
@@ -23,7 +23,7 @@ If you encounter an issue with this add-on, contact [jacob@jpwaters09.com](mailt
 Run an unofficial **Mysterium Network node** on Home Assistant.
 
 ## Usage
-1. Create an account at [https://www.mystnodes.com/](https://mystnodes.co/?referral_code=IW6Y6LzQnDtSrfZPhqDZYjfpOEGrsAuE0C2QNuRV)
+1. Create an account at [https://mystnodes.com/](https://mystnodes.co/?referral_code=IW6Y6LzQnDtSrfZPhqDZYjfpOEGrsAuE0C2QNuRV)
 2. Install this add-on.
 3. Open the add-on’s **Configuration** tab and accept the Mysterium Node Terms and Conditions.
 4. Start the add-on and select **Open Web UI**.
@@ -34,7 +34,7 @@ Run an unofficial **Mysterium Network node** on Home Assistant.
 
 ### What is Mysterium Node?
 
-[Mysterium Node](https://www.mystnodes.com/) lets you operate a node on the Mysterium Network. A node can provide network capacity to the network and may earn MYST tokens, subject to Mysterium’s terms, availability, local laws, tax obligations, and network conditions.
+[Mysterium Node](https://mystnodes.com/) lets you operate a node on the Mysterium Network. A node can provide network capacity to the network and may earn MYST tokens, subject to Mysterium’s terms, availability, local laws, tax obligations, and network conditions.
 
 ### How is your connection used?
 
