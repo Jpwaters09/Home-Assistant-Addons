@@ -1,6 +1,6 @@
 # What's Changed
 
-## v1.43.0
+## v1.43.3
 
 ### Added
-- Updated MYST Nodes to version 1.43.0
+- Updated MYST Nodes to version 1.43.3
