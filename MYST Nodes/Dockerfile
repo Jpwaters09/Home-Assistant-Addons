@@ -1,4 +1,4 @@
-FROM mysteriumnetwork/myst:1.43.9-alpine
+FROM mysteriumnetwork/myst:1.43.10-alpine
 
 RUN apk update && apk add jq
 
